@@ -1,5 +1,5 @@
 #EXTM3U
 #EXT-X-VERSION:3
 #EXTVLCOPT:http-referrer=https://www.rtv.co.id/live/
-#EXT-X-STREAM-INF:CODECS="avc1.4d0029,mp4a.40.2",RESOLUTION=1280x720,BANDWIDTH=2000000
+#EXT-X-STREAM-INF:RESOLUTION=1280x720,BANDWIDTH=2000000
 https://www.rtv.co.id/eagle-hls/rtv.m3u8
