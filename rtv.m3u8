@@ -1,0 +1,4 @@
+#EXTM3U
+#EXTINF:-1,RTV Live
+#EXTVLCOPT:http-referrer=https://www.rtv.co.id/live/
+https://www.rtv.co.id/eagle-hls/rtv.m3u8
